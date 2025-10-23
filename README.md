@@ -56,7 +56,9 @@ liascript-devserver --input README.md --port 3001 --live
 
 - [Javalin](https://javalin.io/) é um framework em Java para desenvolvimento backend de aplicações web
 - Comparável com [Scotty](https://hackage.haskell.org/package/scotty) (Haskell), [Flask](https://flask.palletsprojects.com/en/stable/) (Python) ou [Express.js](https://expressjs.com/) (JavaScript/Node.js)
-- Requer instalação de algumas bibliotecas adicionais (já inclui um servidor HTTP)
+- Mais leve que o popular Spring Boot (este framework usa demais as Java Annotations e acaba escondendo muito a orientação a objetos, por isso não vamos usá-lo)
+- Dependências: requer algumas bibliotecas adicionais (já inclui um servidor HTTP)
+- Gerenciamento de projeto / dependências com ferramentas Gradle ou Maven
 
 ## Exemplos
 
@@ -141,7 +143,7 @@ Observações:
 
 
 
-### Compilação, execução e teste
+### Compilação e execução
 
 - É fornecido um arquivo [Makefile](javalin/Makefile) que contém vários comandos para compilação, execução e teste
   
@@ -149,6 +151,7 @@ Observações:
 
 - O [Makefile](javalin/Makefile) é usado pelo programa `make`, que está instalado no Codespaces
 - Para executar o serviço `HelloJavalin`:
+
   ``` bash
   make hello
   ```
@@ -156,7 +159,7 @@ Observações:
 - Se tudo correr bem, ao iniciar um serviço vai ser criado um servidor web que atenderá às requisições
 
 
-#### Teste
+### Teste
 
 - Para testar cada exemplo, vai ser preciso fazer requisições web para as rotas 
 - Todos exemplos aceitam requisições GET (leitura), que podem ser enviadas pelo navegador na URL
